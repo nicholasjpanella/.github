@@ -1,6 +1,6 @@
 # Nicholas Panella
 
-**Staff Full-Stack Engineer · Tech Lead · Engineering Manager**
+**Staff Full-Stack Engineer · Tech Lead · Engineering Manager**<br>
 Fintech, crypto and payments platforms. Ex-JPMorgan. Tampa, FL (remote).
 
 [nicholasjpanella.com](https://nicholasjpanella.com/) · [LinkedIn](https://linkedin.com/in/nicholasjp)
@@ -9,7 +9,7 @@ Fintech, crypto and payments platforms. Ex-JPMorgan. Tampa, FL (remote).
 
 ### Now
 - **CoinFlip** — Staff engineer and tech lead. Go and TypeScript services, Terraform, DFNS custody, Envoy, WebAuthn, Twilio. I lead and mentor the team.
-- **[Baywire](https://baywire.app)** — Tampa Bay events and places guide I built end to end: ingest pipeline, GraphQL + AI gateway, Next.js PWA, Expo app.
+- **Stealth-stage startup** — Founding engineer. Built the platform end to end: data ingest pipeline, GraphQL API and AI gateway, Next.js PWA, Expo mobile app.
 - **[Kolosys](https://github.com/kolosys)** — Open-source Go libraries for production backends.
 
 ### Open source

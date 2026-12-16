@@ -11,8 +11,21 @@ Fintech, crypto and payments platforms. Ex-JPMorgan. Tampa, FL (remote).
 - **CoinFlip** — Staff engineer and tech lead. Go and TypeScript services, Terraform, DFNS custody, Envoy, WebAuthn, Twilio. I lead and mentor the team.
 - **Stealth-stage startup** — Founding engineer. Built the platform end to end: data ingest pipeline, GraphQL API and AI gateway, Next.js PWA, Expo mobile app.
 - **[Kolosys](https://github.com/kolosys)** — Open-source Go libraries for production backends.
+- **[allegedlyskilled](https://github.com/allegedlyskilled)** — Claude Code plugins and skills for AI-agent engineering workflows.
 
-### Open source
+### AI agent tooling
+
+Install all: `/plugin marketplace add allegedlyskilled/marketplace`
+
+| Plugin | What it does |
+|---|---|
+| [gitsight](https://github.com/allegedlyskilled/gitsight) | Git pane for Claude Code: repos, diffs, graph |
+| [human-style](https://github.com/allegedlyskilled/human-style) | Agent-written commits, PRs and docs that match the repo owner's style |
+| [changelog](https://github.com/allegedlyskilled/changelog) | Keeps a project's changelog current in its own format |
+| [research](https://github.com/allegedlyskilled/research) | Publishes deep-research reports with their sources to a wiki |
+| [seo-ultra](https://github.com/allegedlyskilled/seo-ultra) | Checks SEO decisions against the HTML as served |
+
+### Go libraries
 
 | Project | What it does |
 |---|---|
